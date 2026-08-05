@@ -13,11 +13,12 @@
     <section class="w-full h-[100vh]">
         <header
             class="w-full h-[80px] font-sans bg-white flex items-center justify-between shadow-md sticky top-0 z-50">
-            <div class="ml-[50px] text-[50px] font-mono">
+            <div class="ml-[20px] md:ml-[50px] mr-[20px] text-[20px] leading-tight md:text-[50px] font-mono">
                 <p><a href="#">MR CALEB.</a></p>
             </div>
             <nav>
-                <ul class="flex gap-4 text-[20px] mr-[200px] gap-[50px] text-black-500">
+                <ul
+                    class="flex gap-4 text-[15px] md:text-[20px] mr-[20px] md:mr-[200px] gap-[20px] md:gap-[50px] text-black-500">
                     <li><a href="#" class="hover:text-gray-400 transition duration-300">Home</a></li>
                     <li><a href="#about" class="hover:text-gray-400 transition duration-300">About</a></li>
                     <li><a href="#projects" class="hover:text-gray-400 transition duration-300">Projects</a></li>
@@ -27,11 +28,11 @@
         </header>
 
         <main>
-            <section class="w-full h-[400px] bg-black flex items-center gap-10 p-10">
+            <section class="w-full h-[400px] bg-black flex flex-col md:flex-row items-center gap-10 p-10">
                 <img src="./imgss/profile.png"
-                    class="w-[300px] h-[300px] object-cover rounded-full transition duration-300 hover:scale-105">
-                <div class="max-w-lg">
-                    <h1 class="text-[40px] font-bold mb-4 text-white">Hello, I am Macaulay Caleb</h1>
+                    class="w-[150px] h-[150px] md:w-[300px] md:h-[300px] object-cover rounded-full transition duration-300 hover:scale-105">
+                <div class="max-w-lg text-center md:text-left">
+                    <h1 class=" text-[20px] md:text-[40px] font-bold mb-4 text-white">Hello, I am Macaulay Caleb</h1>
                     <p class="text-white mb-4 text-[20px]">I am a frontend developer passionate about building clean
                         and responsive websites.</p>
                 </div>
@@ -39,10 +40,11 @@
 
             <section id="about" class="grid md:grid-cols-2 gap-10 p-10 bg-black text-white">
                 <div
-                    class="bg-gray-800 p-14 rounded-3xl shadow-xl transition duration-300 hover:shadow-2xl hover:-translate-y-2">
-                    <h2 class="text-5xl font-bold mb-4 text-center">About Me</h2>
-                    <div class="text-8xl mb-3 text-gray-500 font-mono">"</div>
-                    <p class="text-2xl md:text-3xl font-bold leading-relaxed mb-5">I am a frontend developer focused on
+                    class="bg-gray-800 p-10 md:p-14 rounded-3xl shadow-xl transition duration-300 hover:shadow-2xl hover:-translate-y-2">
+                    <h2 class=" text-2xl md:text-3xl md:text-5xl font-bold mb-4 text-center">About Me</h2>
+                    <div class="text-8xl mb-0 md:mb-3 text-gray-500 font-mono">"</div>
+                    <p class="text-2xl text-xl md:text-3xl text-center md:text-left font-bold leading-relaxed mb-5">I am
+                        a frontend developer focused on
                         building clean, responsive, and user-friendly web interfaces.
                         I specialize in creating modern layouts using HTML, CSS, and Tailwind CSS, with attention to
                         detail and strong focus on user experience.
@@ -50,8 +52,8 @@
                 </div>
 
                 <div>
-                    <h2 class="text-4xl md:text-5xl font-bold mt-8 text-center mb-8">My Aim</h2>
-                    <p class="text-gray-400 mb-8 text-2xl leading-relaxed ">I aim to
+                    <h2 class="text-2xl md:text-5xl font-bold mt-8 text-center mb-8">My Aim</h2>
+                    <p class="text-gray-400 mb-8 text-xl md:text-2xl leading-relaxed text-center">I aim to
                         bring ideas to life in the browser and continuously improving my skills through practical
                         projects.
                         My goal is to deliver visually appealing and functional web experiences that meet real-word
@@ -60,22 +62,31 @@
                     <div>
                         <h3 class="text-3xl font-bold mb-5 text-center mt-16">Skills</h3>
                         <div
-                            class="bg-gray-800 rounded-2xl shadow-lg transition duration-300 hover:shadow-lg hover:-translate-y-2 mt-8 p-10 min-h-[200px] text-center">
+                            class="bg-gray-800 rounded-2xl shadow-lg transition duration-300 hover:shadow-lg hover:-translate-y-2 mt-8 p-10 min-h-[200px] text-center flex flex-wrap justify-center gap-2">
                             <h2 class="mb-8 text-[30px] font-bold ">I work with these</h2>
-                            <span class="mr-8 p-4 bg-white text-black rounded-2xl">HTML <i class="fa-brands fa-html5"
-                                    style="color: rgb(14, 33, 69);"></i></span>
-                            <span class="mr-8 p-4 bg-white text-black rounded-2xl">CSS <i class="fa-brands fa-css3-alt"
-                                    style="color: rgb(14, 33, 69);"></i></span>
-                            <span class="mr-8 p-4 bg-white text-black rounded-2xl">JavaScript <i
-                                    class="fa-brands fa-node-js" style="color: rgb(14, 33, 69);"></i></span>
-                            <span class="mr-8 p-4 bg-white text-black rounded-2xl">React <i class="fa-brands fa-react"
-                                    style="color: rgb(14, 33, 69);"></i></span>
+                            <div class="flex flex-wrap justify-center gap-2">
+                                <span class="p-4 bg-white text-black rounded-2xl">
+                                    HTML <i class="fa-brands fa-html5"></i>
+                                </span>
+
+                                <span class="p-4 bg-white text-black rounded-2xl">
+                                    CSS <i class="fa-brands fa-css3-alt"></i>
+                                </span>
+
+                                <span class="p-4 bg-white text-black rounded-2xl">
+                                    JavaScript <i class="fa-brands fa-node-js"></i>
+                                </span>
+
+                                <span class="p-4 bg-white text-black rounded-2xl">
+                                    React <i class="fa-brands fa-react"></i>
+                                </span>
+                            </div>
                         </div>
                     </div>
                 </div>
             </section>
             <section id="projects" class="py-20 bg-black text-white px-10">
-                <h2 class="text-4xl font-bold mb-10">Projects</h2>
+                <h2 class=" text-2xl md:text-4xl text-center md:text-left font-bold mb-10">Projects</h2>
                 <div class="grid md:grid-cols-2 gap-8">
                     <div class="bg-gray-800 rounded-2xl overflow-hidden hover:scale-105 transition duration-300">
                         <a href="https://calebmacaulay-gif.github.io/main-project/" target="_blank"><img
@@ -85,34 +96,41 @@
                             <p>A Project showing the Importance of Easier Communication via Connectify.</p>
                         </div>
 
-                    
-                </div>
-                <div class="bg-gray-800 rounded-2xl overflow-hidden hover:scale-105 transition duration-300">
-                    <a href="./comb/work51.html" target="_blank"><img src="imgss/Screenshot (13).png" alt="" class="w-full h-48 object-cover object-top"></a>
-                    <div class="p-6">
-                        <h3 class="text-2xl font-semibold mb-4">Learn how to design your Website.</h3>
-                        <p>Still a work in progress project showing how to effectively design your website like a pro.</p>
+
                     </div>
-                </div>
+                    <div class="bg-gray-800 rounded-2xl overflow-hidden hover:scale-105 transition duration-300">
+                        <a href="./comb/work51.html" target="_blank"><img src="imgss/Screenshot (13).png" alt=""
+                                class="w-full h-48 object-cover object-top"></a>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-4">Learn how to design your Website.</h3>
+                            <p>Still a work in progress project showing how to effectively design your website like a
+                                pro.</p>
+                        </div>
+                    </div>
                 </div>
             </section>
             <section id="Contact" class="min-h-screen bg-black flex items-center justify-center px-6">
-                <div class="bg-gray-900 p-10 rounded-3xl shadow-2xl w-full max-w-2xl">
+                <div class="bg-gray-900  p-7 md:p-10 rounded-3xl shadow-2xl w-full max-w-2xl">
                     <h2 class="text-3xl font-bold text-white mb-6 text-center">Contact Me</h2>
                     <form class="flex flex-col gap-6">
                         <div>
                             <label class="text-gray-400 text-sm">Name</label>
-                            <input type="text" class="w-full mt-2 p-3 rounded-lg bg-gray-800 text-white outline-none focus:ring-2 focus:ring-gray-500 transition">
+                            <input type="text"
+                                class="w-full mt-2 p-3 rounded-lg bg-gray-800 text-white outline-none focus:ring-2 focus:ring-gray-500 transition">
                         </div>
                         <div>
                             <label class="text-gray-400 text-sm">Email</label>
-                            <input type="text" class="w-full mt-2 p-3 rounded-lg bg-gray-800 text-white outline-none focus:ring-2 focus:ring-gray-500 transition">
+                            <input type="text"
+                                class="w-full mt-2 p-3 rounded-lg bg-gray-800 text-white outline-none focus:ring-2 focus:ring-gray-500 transition">
                         </div>
                         <div>
                             <label class="text-gray-400 text-sm">Leave a message</label>
-                            <textarea class="w-full mt-2 p-3 rounded-lg bg-gray-800 text-white outline-none focus:ring-2 focus:ring-gray-500 transition h-32"></textarea>
+                            <textarea
+                                class="w-full mt-2 p-3 rounded-lg bg-gray-800 text-white outline-none focus:ring-2 focus:ring-gray-500 transition h-32"></textarea>
                         </div>
-                        <button class="w-full bg-white text-black py-3 rounded-lg font-semibold hover:bg-gray-300 transition-all duration-300">Send Message</button>
+                        <button
+                            class="w-full bg-white text-black py-3 rounded-lg font-semibold hover:bg-gray-300 transition-all duration-300">Send
+                            Message</button>
                     </form>
                 </div>
             </section>
